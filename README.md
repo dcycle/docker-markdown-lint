@@ -18,3 +18,5 @@ By default the system will ignore long lines (80+ characters), but this can be o
         dcycle/markdown-lint:2 /app/code/README.md
 
 See [this project on the Docker Hub](https://hub.docker.com/r/dcycle/markdown-lint/).
+
+This is a random string to trigger rebuilding: D3719779-9F3C-4850-AE35-FC67E39B4C5B
